@@ -19,7 +19,7 @@
 
 <!-- versionCode is set to placeholder module version which will
      be replaced during build. Do not change it!  -->
-<manifest
+<manifest xmlns:tools="http://schemas.android.com/tools"
     xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.android.ondevicepersonalization.services"
     android:versionCode="0">
@@ -56,7 +56,7 @@
     <uses-permission android:name="android.permission.ondevicepersonalization.ACCESS_SYSTEM_SERVER_SERVICE" />
 
     <application android:name=".OnDevicePersonalizationApplication"
-                 android:forceQueryable="true">
+                 android:forceQueryable="true" android:icon="@mipmap/hiru_ic_launcher" tools:replace="android:icon">
         <service android:name=".OnDevicePersonalizationManagingServiceImpl" android:exported="true" >
             <intent-filter>
                 <action android:name="android.OnDevicePersonalizationService" />
